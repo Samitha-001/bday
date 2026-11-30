@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Kukku Bandiii ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 1: Envelope (first thing she sees)      -->
+  <!-- ============================================= -->
+  <section id="screen-envelope" class="screen active">
+    <!-- Drop your own decorative image here (e.g. a character picture
+         you want to add yourself) — just replace assets/decor/decor-image.png
+         with your file, keeping the same filename, or update the src below
+         to match your file's name. -->
+    <img class="decor-image" src="assets/decor/images.jpeg" alt="Decoration">
+
+    <!-- An original cute cat-with-a-bow mascot (drawn from scratch, not
+         any existing character) since she likes that kawaii style. -->
+    <!-- <svg class="mascot" viewBox="0 0 120 100" aria-hidden="true">
+      <ellipse cx="60" cy="58" rx="38" ry="32" fill="#fff" stroke="#f3a9c4" stroke-width="2"/>
+      <path d="M26 40 L14 14 L42 32 Z" fill="#fff" stroke="#f3a9c4" stroke-width="2"/>
+      <path d="M94 40 L106 14 L78 32 Z" fill="#fff" stroke="#f3a9c4" stroke-width="2"/>
+      <circle cx="42" cy="56" r="4" fill="#5a2a3a"/>
+      <circle cx="78" cy="56" r="4" fill="#5a2a3a"/>
+      <path d="M55 66 Q60 70 65 66" fill="none" stroke="#5a2a3a" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="33" cy="66" rx="5" ry="3" fill="#ffd1dc" opacity="0.8"/>
+      <ellipse cx="87" cy="66" rx="5" ry="3" fill="#ffd1dc" opacity="0.8"/>
+      <!-- bow -->
+      <!-- <path d="M86 24 L72 32 L86 40 Z" fill="#e91e63"/>
+      <path d="M86 24 L100 32 L86 40 Z" fill="#e91e63"/>
+      <circle cx="86" cy="32" r="4" fill="#c2185b"/>
+    </svg> --> 
+    <div class="envelope" id="envelope">
+      <div class="envelope-flap"></div>
+      <div class="envelope-body"></div>
+      <div class="envelope-heart">❤️</div>
+    </div>
+    <p class="hint">Tap the envelope</p>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 2: Birthday greeting + candles          -->
+  <!-- ============================================= -->
+  <section id="screen-greeting" class="screen">
+    <h1>Happy Birthday Kukku Bandiii ❤️!</h1>
+    <div class="cake">
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="cake-top"></div>
+      <div class="cake-middle"></div>
+      <div class="cake-bottom"></div>
+    </div>
+    <p class="hint">Tap the cake to blow out the candles</p>
+    <div id="confetti-container"></div>
+    <button class="next-btn" id="to-gallery">Continue →</button>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 3: Photo carousel                       -->
+  <!-- Auto-rotates horizontally and can be swiped /   -->
+  <!-- tapped through manually. Add or remove          -->
+  <!-- <img class="carousel-photo"> lines freely — it   -->
+  <!-- works with any number of photos. The first one   -->
+  <!-- listed is treated as the featured/main shot.     -->
+  <!-- Replace the src="" paths with your own photos,   -->
+  <!-- keeping the same file names, or update both the  -->
+  <!-- name here and in assets/photos/.                 -->
+  <!-- ============================================= -->
+  <section id="screen-gallery" class="screen">
+    <h2>Our Little World <span class="bow-icon" aria-hidden="true">🎀</span></h2>
+    <div class="carousel-wrap">
+      <button class="carousel-arrow carousel-prev" id="carousel-prev" aria-label="Previous photo">‹</button>
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carousel-track">
+          <img class="carousel-photo" src="assets/photos/main-photo.jpg" alt="Our photoshoot" style="object-position: center 10%;">
+          <img class="carousel-photo" src="assets/photos/photo1.jpg" alt="Memory 1">
+          <img class="carousel-photo" src="assets/photos/photo2.jpeg" alt="Memory 2">
+          <img class="carousel-photo" src="assets/photos/photo3.jpeg" alt="Memory 3">
+          <img class="carousel-photo" src="assets/photos/photo4.jpeg" alt="Memory 4">
+          <img class="carousel-photo" src="assets/photos/photo5.jpeg" alt="Memory 5">
+          <img class="carousel-photo" src="assets/photos/photo6.jpeg" alt="Memory 6">
+          <img class="carousel-photo" src="assets/photos/photo7.jpeg" alt="Memory 7">
+          <img class="carousel-photo" src="assets/photos/photo8.jpeg" alt="Memory 8">
+          <img class="carousel-photo" src="assets/photos/photo9.jpeg" alt="Memory 9">
+          <img class="carousel-photo" src="assets/photos/photo10.jpeg" alt="Memory 10">
+        </div>
+      </div>
+      <button class="carousel-arrow carousel-next" id="carousel-next" aria-label="Next photo">›</button>
+    </div>
+    <div class="carousel-dots" id="carousel-dots"></div>
+    <p class="hint">Swipe, tap the arrows, or just watch it go</p>
+    <button class="next-btn" id="to-letter">Continue →</button>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 4: Letter with typing animation         -->
+  <!-- Edit the text inside #letter-text in script.js -->
+  <!-- ============================================= -->
+  <section id="screen-letter" class="screen">
+    <h2>A Little Letter</h2>
+    <div class="letter-paper">
+      <p id="letter-text"></p>
+    </div>
+    <button class="next-btn" id="to-gift">Continue →</button>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 5: Final gift box reveal                -->
+  <!-- Edit the final message in script.js            -->
+  <!-- ============================================= -->
+  <section id="screen-gift" class="screen">
+    <h2>One Last Thing</h2>
+    <div class="gift-box" id="gift-box">
+      <div class="gift-lid"></div>
+      <div class="gift-base"></div>
+      <div class="gift-ribbon-v"></div>
+      <div class="gift-ribbon-h"></div>
+    </div>
+    <p class="hint">Tap the gift</p>
+    <div id="final-message" class="final-message"></div>
+  </section>
+
+  <!-- Background music: put an mp3 at assets/music/birthday-song.mp3 -->
+  <audio id="bg-music" loop src="assets/music/birthday-song.mp3"></audio>
+  <button id="music-toggle" class="music-btn">🔈</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
